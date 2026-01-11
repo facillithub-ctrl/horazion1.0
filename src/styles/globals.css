@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  /* Cores Primárias Horazion Group */
+  --horazion-red: #B6192E;
+  --horazion-black: #000000;
+  --horazion-grey: #545454;
+  --horazion-white: #FFFFFF;
+  
+  /* Fundo da Página (conforme especificação do Header) */
+  --horazion-bg-page: #E6E6E6;
+}
+
+@layer base {
+  body {
+    /* Usando a variável direta para evitar o erro de build */
+    background-color: var(--horazion-white);
+    color: var(--horazion-black);
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-semibold;
+    color: var(--horazion-black);
+  }
+
+  p {
+    @apply font-normal;
+    color: var(--horazion-grey);
+  }
+}
